@@ -6,7 +6,7 @@ A static site (plain HTML/CSS/JS, no build step) for GitHub Pages.
 1. On GitHub, create a new **public** repository named exactly `Dark-Awesome.github.io`.
 2. Upload everything in this folder (keep the `assets/` and `posts/` folders) and commit.
 3. Go to **Settings → Pages**, set Source to "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. After a minute the site is live at https://dark-awesome.github.io
+4. After a minute the site is live at https://meghanshu.io
 
 ## Pages
 index.html (home) · research.html · publications.html · projects.html · writing.html · cv.html · posts/
