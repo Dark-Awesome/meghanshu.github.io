@@ -1,0 +1,185 @@
+%-------------------------
+% Resume in LaTeX — Meghanshu Verma
+% Based on Jake Gutierrez's resume template (MIT License)
+% Lines marked %TODO are where a concrete number/link would strengthen a bullet.
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Meghanshu Verma} \\ \vspace{1pt}
+    \small +91-9541099356 $|$ \href{mailto:MeghanshuVerma123456@gmail.com}{\underline{MeghanshuVerma123456@gmail.com}} $|$
+    \href{https://linkedin.com/in/meghanshu}{\underline{linkedin.com/in/meghanshu}} $|$
+    \href{https://github.com/Dark-Awesome}{\underline{github.com/Dark-Awesome}}
+    % %TODO add Google Scholar: $|$ \href{https://scholar.google.com/...}{\underline{Google Scholar}}
+\end{center}
+
+\vspace{-6pt}
+\small{\textbf{Research Interests:} Optimization for ML, information geometry, natural-gradient methods, federated learning.}
+\vspace{-2pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{Bengaluru, India}
+      {M.Tech (Research), Electrical Communication Engineering; Advisor: Dr. Sundeep Chepuri}{Aug. 2026 -- Present}
+      % %TODO add one line on thesis area once fixed, e.g. \resumeItemListStart \resumeItem{Thesis: ...} \resumeItemListEnd
+    \resumeSubheading
+      {Indian Institute of Technology (IIT) Jammu}{Jammu, India}
+      {B.Tech, Electrical Engineering; CGPA: 7.07/10; Bachelor's thesis under Dr. Badri N. Subudhi}{Nov. 2021 -- May 2025}
+  \resumeSubHeadingListEnd
+
+%-----------COURSEWORK-----------
+\section{Relevant Coursework}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Graduate (IISc)}{: Matrix Theory (E2 212), Linear and Nonlinear Optimization (E1 251), Random Processes (E2 202)} \\
+     \textbf{Undergraduate (IIT Jammu)}{: Deep Learning, Statistical Foundations of Machine Learning, Artificial Intelligence, Advanced Digital Signal Processing, Signals and Systems, Data Structures and Algorithms}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Research Intern, TEEP Program}{June 2025 -- Sep. 2025}
+      {National Chung Cheng University (CCU); Advisor: Prof. Tsung-Wei (Jimmy) Chiang}{Minxiong, Taiwan}
+      \resumeItemListStart
+        \resumeItem{Developed Stochastic Natural Gradient Descent (SNGD), a curvature-aware alternative to SGD for \textbf{federated learning}.}
+        \resumeItem{Framed training as optimization on a \textbf{Riemannian manifold} with the Fisher information metric.}
+        \resumeItem{Derived a \textbf{unified natural-gradient framework} for arbitrary loss functions that recovers standard NGD as a special case; manuscript in preparation.}
+        % %TODO add an empirical result, e.g. "X\% fewer communication rounds than FedAvg on CIFAR-10"
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Project (Remote Collaboration)}{Aug. 2024 -- Jan. 2025}
+      {UiT -- The Arctic University of Norway; Advisor: Prof. Robert Jenssen}{Echocardiogram Event Detection}
+      \resumeItemListStart
+        \resumeItem{Developed unsupervised representation-learning methods for \textbf{cardiac event detection} in echocardiogram videos (Stanford EchoLVH dataset) using PyTorch.}
+        \resumeItem{Built an OpenCV/Pandas preprocessing pipeline to standardize videos and fix dataset inconsistencies.}
+        % %TODO add the outcome, e.g. "detected end-diastole/end-systole frames within N frames of expert annotations"
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+ \begin{itemize}[leftmargin=0.15in, itemsep=0pt]
+  \small
+  \item \textbf{M. Verma} and T.-W. Chiang. ``Godambe Natural Gradient Descent: A Generalization of Natural Gradient Methods'' (working title). \textit{Manuscript in preparation.}
+  \item R. Kaul, \textbf{M. Verma}, H. Singh, S. Anjum, and S. Sharma. ``Artificial Intelligence in Dentistry: Training and Testing a Caries Detection Model with Intraoral Scans.'' \textit{Journal of Conservative Dentistry and Endodontics}, 29(5), 497--502, 2026.
+  \item A. Sharma, S. Saumya, \textbf{M. Verma}, H. Singh, B. N. Subudhi, V. Jakhetiya, and U. Satija. ``SW-LSTM: Strong-Weak Long Short-Term Memory Fusion Network for Forecasting Pandemic Spread in India.'' \textit{IEEE CSPA}, Malaysia, 2025.
+  \item \textbf{M. Verma}, K. Arora, P. Kumar, K. Trivedi, J. Yadav, and S. K. Pandey. ``Quantum Convolutional Neural Networks with Residual Learning: Advancing Quantum Model Architectures.'' \textit{NCVPRIPG}, IIT Jammu, India, 2025.
+  \item \textbf{M. Verma}, S. Dixit, H. Singh, B. N. Subudhi, V. Jakhetiya, and R. Kaul. ``Detect Before Decay: Early Diagnosis of Dental Caries via Intraoral Scans.'' \textit{NCVPRIPG}, IIT Jammu, India, 2025.
+  \item \textbf{M. Verma}, H. Singh, B. N. Subudhi, V. Jakhetiya, and U. Satija. ``Self-Attention Based Architecture for Forecasting the Pandemic Spread in India.'' \textit{IEEE INDICON}, Kolkata, India, 2024.
+  % %TODO add \href{DOI-URL}{[Link]} after each published paper
+ \end{itemize}
+ \vspace{-6pt}
+
+%-----------PROJECTS / TEACHING-----------
+\section{Projects and Teaching}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Transformer from Scratch} $|$ \emph{Python, NumPy} $|$ \href{https://github.com/Dark-Awesome}{\underline{Code}}}{Apr. 2025 -- May 2025}
+          \resumeItemListStart
+            \resumeItem{Implemented the ``Attention Is All You Need'' encoder--decoder in pure NumPy (scaled dot-product and multi-head attention, positional encoding, encoder/decoder blocks); validated on synthetic seq2seq tasks.}
+            % %TODO replace the Code link with the repo URL; add an accuracy figure
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Machine Learning Trainer} $|$ \emph{Nucleon Limited, Jammu}}{May 2024 -- Aug. 2024}
+          \resumeItemListStart
+            \resumeItem{Taught a hands-on ML curriculum to a cohort of \textbf{60--70 students} (NumPy, Pandas, Matplotlib, scikit-learn on real-world datasets) and mentored them through end-to-end projects.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C/C++, SQL (PostgreSQL), Bash} \\
+     \textbf{Machine Learning}{: PyTorch, JAX, TensorFlow, scikit-learn, NumPy, Pandas, OpenCV} \\
+     \textbf{Tools}{: Git, GitHub, Docker, Jupyter, Google Colab, VS Code, PyCharm}
+    }}
+ \end{itemize}
+
+\end{document}

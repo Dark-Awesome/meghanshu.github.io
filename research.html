@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Research · Meghanshu Verma</title>
+<meta name="description" content="Research of Meghanshu Verma: natural gradient descent, curvature-aware optimization, dental imaging and forecasting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav><a class="me" href="index.html">Meghanshu Verma</a><ul><li><a href="index.html">Home</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="publications.html">Publications</a></li><li><a href="projects.html">Projects</a></li><li><a href="writing.html">Writing</a></li><li><a href="cv.html">CV</a></li></ul></nav>
+  <h1 class="page">Research</h1>
+</div>
+<section id="current"><div class="wrap grid">
+  <h2>Current</h2>
+  <div class="body">
+    <p class="lede">Godambe natural gradient descent.</p>
+    <p>Natural gradient descent preconditions each step with the Fisher information, which is tied to likelihood-based losses. I am developing a generalization built on Godambe information, the sandwich form that covers estimating functions and arbitrary losses, so that standard natural gradient descent appears as a special case. The work includes a practical implementation, and a manuscript is in preparation with <a href="https://sites.google.com/view/twchiang/%E9%A6%96%E9%A0%81">Prof. Tsung-Wei (Jimmy) Chiang</a>.</p>
+    <p>At IISc I am part of the <a href="https://ece.iisc.ac.in/~siplab/">Signal and Information Processing Lab (SIPL)</a>, advised by <a href="https://ece.iisc.ac.in/~spchepuri/">Dr. Sundeep Chepuri</a>.</p>
+  </div>
+</div></section>
+<section id="previous"><div class="wrap grid">
+  <h2>Previous</h2>
+  <div class="body">
+    <p class="lede">Curvature-aware optimization, grounded in information geometry.</p>
+    <p>During my internship at National Chung Cheng University (Taiwan Experience Education Program, June–September 2025), I studied stochastic natural gradient descent as a replacement for SGD in federated learning. Training is framed as movement on a Riemannian manifold whose metric is the Fisher information, so each update accounts for how the model's predictions change rather than how its raw parameters change.</p>
+    <figure style="margin:28px 0 8px">
+      <div class="fig" id="ngfig" role="img" aria-label="Contour map of an ill-conditioned loss. Gradient descent zigzags across the valley while the natural gradient follows a straight path to the optimum."></div>
+      <figcaption><b>Fig. 1</b> On an ill-conditioned loss, gradient descent zigzags across the valley. The natural gradient rescales each step by the local curvature and heads straight for the optimum.</figcaption>
+      <button class="replay" id="replay" type="button">Replay</button>
+    </figure>
+    <p style="margin-top:20px">The internship concluded with a unified natural-gradient update for arbitrary loss functions, the starting point for my current work.</p>
+    <ul class="tags"><li>Natural gradient</li><li>Fisher information</li><li>Riemannian optimization</li><li>Federated learning</li></ul>
+  </div>
+</div></section>
+<section id="dental"><div class="wrap grid">
+  <h2>Dental diagnosis</h2>
+  <div class="body">
+    <p class="lede">Detecting caries early from intraoral scans.</p>
+    <p>With dental clinicians, I built and clinically tested deep-learning models that flag suspected caries and fillings on 3D intraoral scans. The work appeared in the <a href="https://pubmed.ncbi.nlm.nih.gov/42306595/">Journal of Conservative Dentistry and Endodontics</a> (2026) and at NCVPRIPG 2025.</p>
+    <div class="gallery two">
+      <figure class="shot"><img src="assets/img/dental-dataset.jpg" alt="Grid of intraoral 3D scans of dental arches" loading="lazy"><figcaption><b>Dataset</b> Intraoral scans of upper and lower arches.</figcaption></figure>
+      <figure class="shot"><img src="assets/img/caries-predictions.jpg" alt="Model predictions drawn as boxes on intraoral scans" loading="lazy"><figcaption><b>Predictions</b> Detected suspected caries and fillings with confidence scores.</figcaption></figure>
+    </div>
+    <div class="gallery">
+      <figure class="shot"><img src="assets/img/intraoral-scan.jpg" alt="Close-up intraoral scan of a lower arch" loading="lazy"><figcaption>A single arch from the scanner.</figcaption></figure>
+      <figure class="shot"><img src="assets/img/expo-scanning.jpg" alt="Meghanshu scanning a volunteer's teeth with an intraoral scanner at an expo" loading="lazy"><figcaption>Live intraoral scanning demo at Nava-Pravartan 2025, IIT Jammu.</figcaption></figure>
+      <figure class="shot"><img src="assets/img/expo-presenting.jpg" alt="Meghanshu presenting a research poster" loading="lazy"><figcaption>Presenting the work at Nava-Pravartan 2025.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+<section id="forecasting"><div class="wrap grid">
+  <h2>Forecasting</h2>
+  <div class="body">
+    <p class="lede">Attention models for pandemic spread in India.</p>
+    <p>With <a href="https://sites.google.com/view/badrisubudhi/home?authuser=0">Dr. Badri N. Subudhi</a> at IIT Jammu, I developed a self-attention forecasting architecture (<a href="https://ieeexplore.ieee.org/document/10958378">IEEE INDICON 2024</a>) and co-developed SW-LSTM, a strong–weak LSTM fusion network (<a href="https://ieeexplore.ieee.org/document/10933084">IEEE CSPA 2025</a>).</p>
+    <div class="gallery" style="max-width:480px"><figure class="shot"><img src="assets/img/india-map.jpg" alt="Map of India with location markers" loading="lazy"><figcaption>Map from the pandemic-forecasting project.</figcaption></figure></div>
+  </div>
+</div></section>
+<section id="earlier"><div class="wrap grid">
+  <h2>Earlier</h2>
+  <div class="body">
+    <ol class="list">
+      <li><span class="yr">2024–25</span><div><span class="t">Unsupervised learning for echocardiography</span><span class="au">With <a href="https://en.uit.no/ansatte/person?p_document_id=41060">Prof. Robert Jenssen</a>, UiT. Representation learning for cardiac event detection in echocardiogram videos from the Stanford EchoLVH dataset.</span></div></li>
+      <li><span class="yr">2025</span><div><span class="t">Quantum convolutional networks</span><span class="au">Residual learning for quantum CNN architectures. <a href="https://link.springer.com/chapter/10.1007/978-3-032-08511-5_33">NCVPRIPG 2025</a>, <a href="https://github.com/f361015/Quantum-CNN-TicTacToe">code</a>.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<div class="wrap"><footer><span>Meghanshu Verma · SIPL, Department of ECE, Indian Institute of Science</span><span><a href="mailto:MeghanshuVerma123456@gmail.com">MeghanshuVerma123456@gmail.com</a></span></footer></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
