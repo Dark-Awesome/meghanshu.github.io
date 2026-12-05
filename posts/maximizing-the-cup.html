@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Maximizing the Cup · Meghanshu Verma</title>
+<meta name="description" content="For a fixed volume, an open cylindrical cup uses the least material when its height equals its radius.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <nav><a class="me" href="../index.html">Meghanshu Verma</a><ul><li><a href="../index.html">Home</a></li><li><a href="../research.html">Research</a></li><li><a href="../publications.html">Publications</a></li><li><a href="../projects.html">Projects</a></li><li><a href="../writing.html" aria-current="page">Writing</a></li><li><a href="../cv.html">CV</a></li></ul></nav>
+  <h1 class="page" style="max-width:16ch">Maximizing the Cup</h1>
+</div>
+<section><div class="wrap grid">
+  <h2>A small observation in optimization</h2>
+  <div class="body post-body">
+    <p class="post-meta">December 2026 · Optimization</p>
+    <p>Something interesting I noticed about tea cups in India is that their shapes seem to vary quite a bit.</p>
+    <p>In Bengaluru, I often come across cups that are relatively wide and shallow, whereas in North India, I've noticed cups that are comparatively narrow and tall.</p>
+    <p>It made me wonder: is there some mathematics behind how we design something as ordinary as a cup?</p>
+    <p>Suppose we want to design a cylindrical cup that holds a fixed amount of liquid. We could make it wider and shorter, or narrower and taller. Both cups might hold exactly the same volume, but they would require different amounts of material to manufacture.</p>
+    <p>This led me to a simple optimization question:</p>
+    <p><strong>For a fixed volume, what dimensions of a cylindrical cup minimize the surface area?</strong></p>
+    <h2>Setting up the problem</h2>
+    <p>Consider an ordinary cylindrical cup with an open top and a flat circular base.</p>
+    <p>Let:</p>
+    <ul>
+      <li>\(r\) be the radius of the cup.</li>
+      <li>\(h\) be its height.</li>
+      <li>\(V\) be its fixed volume.</li>
+      <li>\(A\) be its surface area.</li>
+    </ul>
+    <p>Since the cup has an open top, its surface area consists of its curved side and its circular base.</p>
+    <p>Therefore,</p>
+    \[A=\pi r^2+2\pi rh.\]
+    <p>The volume of the cup is</p>
+    \[V=\pi r^2h.\]
+    <p>Since we want to keep the volume constant, we can express the height in terms of the radius:</p>
+    \[h=\frac{V}{\pi r^2}.\]
+    <p>Substituting this into the surface-area equation,</p>
+    \[A(r)=\pi r^2+2\pi r\left(\frac{V}{\pi r^2}\right).\]
+    <p>Simplifying,</p>
+    \[A(r)=\pi r^2+\frac{2V}{r}.\]
+    <p>Now we have expressed the surface area as a function of just one variable, the radius.</p>
+    <h2>Finding the minimum</h2>
+    <p>To minimize the surface area, differentiate with respect to \(r\):</p>
+    \[\frac{dA}{dr}=2\pi r-\frac{2V}{r^2}.\]
+    <p>At the minimum,</p>
+    \[2\pi r-\frac{2V}{r^2}=0.\]
+    <p>Rearranging,</p>
+    \[\pi r^3=V.\]
+    <p>But we already know that</p>
+    \[V=\pi r^2h.\]
+    <p>Equating the two expressions,</p>
+    \[\pi r^3=\pi r^2h.\]
+    <p>Hence,</p>
+    \[\boxed{h=r}.\]
+    <p>We can also verify that this is indeed a minimum:</p>
+    \[\frac{d^2A}{dr^2}=2\pi+\frac{4V}{r^3}>0.\]
+    <p>Thus, the surface area is minimized when the height of the cup equals its radius.</p>
+    <h2>A small takeaway</h2>
+    <p>I found this result interesting because it connects a simple everyday observation with a fundamental idea in optimization.</p>
+    <p>The different cup shapes we encounter might reflect different practical preferences, serving styles and design constraints. The mathematical model, however, gives us a particularly neat result:</p>
+    \[\boxed{\text{Height}=\text{Radius}.}\]
+    <p>For an open cylindrical cup with a fixed capacity, this is the proportion that minimizes the material required under our idealized assumptions.</p>
+    <p>Perhaps there is more mathematics hidden in everyday objects than we initially notice. Sometimes, all it takes is a simple observation to turn an ordinary cup into an optimization problem.</p>
+    <p style="margin-top:36px"><a href="../writing.html">← All writing</a></p>
+  </div>
+</div></section>
+
+<div class="wrap"><footer><span>Meghanshu Verma · SIPL, Department of ECE, Indian Institute of Science</span><span><a href="mailto:MeghanshuVerma123456@gmail.com">MeghanshuVerma123456@gmail.com</a></span></footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>
