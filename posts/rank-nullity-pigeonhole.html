@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Rank–Nullity and Pigeonholes · Meghanshu Verma</title>
+<meta name="description" content="The Rank–Nullity Theorem through the Pigeonhole Principle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <nav><a class="me" href="../index.html">Meghanshu Verma</a><ul><li><a href="../index.html">Home</a></li><li><a href="../research.html">Research</a></li><li><a href="../publications.html">Publications</a></li><li><a href="../projects.html">Projects</a></li><li><a href="../writing.html" aria-current="page">Writing</a></li><li><a href="../cv.html">CV</a></li></ul></nav>
+  <h1 class="page" style="max-width:16ch">The Rank–Nullity Theorem and the Pigeonhole Principle</h1>
+</div>
+<section><div class="wrap grid">
+  <h2>A small observation</h2>
+  <div class="body post-body">
+    <p class="post-meta">December 2026 · Linear algebra</p>
+    <p>While studying linear algebra, I came across a rather interesting way to think about the Rank–Nullity Theorem through the Pigeonhole Principle. I thought it was a neat connection worth sharing.</p>
+    <p>Recall the Rank–Nullity Theorem: for a linear transformation \(T:V\to W\), where \(V\) is finite-dimensional,</p>
+    \[\dim V=\dim(\ker T)+\dim(\operatorname{Im}T).\]
+    <p>Here is the observation.</p>
+    <p>Suppose \(V\) and \(W\) are finite-dimensional vector spaces over a finite field \(\mathbb F_q\), with</p>
+    \[\dim V=n,\qquad \dim W=m.\]
+    <p>Since the number of elements in a finite-dimensional vector space over \(\mathbb F_q\) is \(q^{\dim V}\), we have</p>
+    \[|V|=q^n,\qquad |W|=q^m.\]
+    <p>Now, if \(n>m\), then \(q^n>q^m\). In other words, there are more elements in the domain than in the codomain.</p>
+    <p>By the Pigeonhole Principle, there must exist two distinct vectors \(u,v\in V\) such that</p>
+    \[T(u)=T(v).\]
+    <p>Since \(T\) is linear,</p>
+    \[T(u-v)=T(u)-T(v)=0.\]
+    <p>But \(u\neq v\), so \(u-v\neq 0\). Hence, the kernel contains a nonzero vector.</p>
+    <p>This already gives us an interesting result: a linear transformation from a higher-dimensional space to a lower-dimensional space cannot be injective.</p>
+    <p>We can actually take this observation a little further.</p>
+    <p>For any \(y\in\operatorname{Im}T\), suppose \(T(x)=y\). Every preimage of \(y\) can be written as</p>
+    \[x+z,\qquad z\in\ker T.\]
+    <p>Therefore, every element of the image has exactly \(|\ker T|\) preimages.</p>
+    <p>Since these preimage sets partition the domain, we get</p>
+    \[|V|=|\ker T|\cdot|\operatorname{Im}T|.\]
+    <p>Let</p>
+    \[\dim(\ker T)=k,\qquad \dim(\operatorname{Im}T)=r.\]
+    <p>Substituting the cardinalities,</p>
+    \[q^n=q^k\cdot q^r.\]
+    <p>Thus,</p>
+    \[q^n=q^{k+r}.\]
+    <p>Comparing exponents,</p>
+    \[\boxed{n=k+r}.\]
+    <p>And that is exactly the Rank–Nullity Theorem!</p>
+    <p>Of course, this counting argument uses a finite field, whereas the Rank–Nullity Theorem holds over arbitrary fields. Nevertheless, I found it interesting that such a fundamental result can be understood through a simple counting principle.</p>
+    <p>Sometimes, looking at a familiar mathematical idea from a different perspective is enough to make it interesting all over again.</p>
+    <p style="margin-top:36px"><a href="../writing.html">← All writing</a></p>
+  </div>
+</div></section>
+
+<div class="wrap"><footer><span>Meghanshu Verma · SIPL, Department of ECE, Indian Institute of Science</span><span><a href="mailto:MeghanshuVerma123456@gmail.com">MeghanshuVerma123456@gmail.com</a></span></footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>
