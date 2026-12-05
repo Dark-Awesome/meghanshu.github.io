@@ -3,10 +3,10 @@
 A static site (plain HTML/CSS/JS, no build step) for GitHub Pages.
 
 ## Publish it (about 5 minutes)
-1. On GitHub, create a new **public** repository named exactly `meghanshu.io`.
+1. On GitHub, create a new **public** repository named exactly `meghanshu.github.io`.
 2. Upload everything in this folder (keep the `assets/` and `posts/` folders) and commit.
 3. Go to **Settings → Pages**, set Source to "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. After a minute the site is live at https://meghanshu.io
+4. After a minute the site is live at https://meghanshu.github.io
 
 ## Pages
 index.html (home) · research.html · publications.html · projects.html · writing.html · cv.html · posts/
